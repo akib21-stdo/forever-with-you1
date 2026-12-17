@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170f24">
+  <title>A Little Question</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+
+  <main>
+    <!-- Welcome / login screen -->
+    <section id="welcomeScreen" class="screen welcome-screen">
+      <div class="photo-panel login-art" role="img" aria-label="Soft illustrated night garden"></div>
+      <div class="glass-card welcome-card">
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+        <div class="mini-heart" aria-hidden="true">♡</div>
+        <h1>Before we begin...</h1>
+        <p class="intro">There is something special waiting here.<br>First, tell me your name.</p>
+        <form id="nameForm">
+          <label for="nameInput">Your name</label>
+          <input id="nameInput" type="text" placeholder="Enter your name" autocomplete="name" required>
+          <p id="nameError" class="error" aria-live="polite"></p>
+          <button class="primary-button" type="submit">Open your surprise <span>✦</span></button>
+        </form>
+        <p class="tiny-note">Made with care, just for you.</p>
+      </div>
+    </section>
+
+    <!-- Proposal screen -->
+    <section id="proposalScreen" class="screen proposal-screen is-hidden">
+      <div class="photo-panel proposal-art" role="img" aria-label="Illustrated rose garden at sunset"></div>
+      <div class="glass-card proposal-card">
+        <p class="eyebrow">ONE IMPORTANT QUESTION</p>
+        <div class="ring-stage" aria-hidden="true">
+          <div class="ring-halo"></div>
+          <div class="ring-orbit orbit-a"></div>
+          <div class="ring-orbit orbit-b"></div>
+          <div class="ring">💍</div>
+          <span class="ring-spark spark-a">✦</span>
+          <span class="ring-spark spark-b">✧</span>
+        </div>
+        <p class="script-line">A future full of little moments...</p>
+        <h2 id="proposalHeading">Will you marry me?</h2>
+        <p class="proposal-copy">I would love to build a life filled with kindness, laughter, and beautiful memories with you.</p>
+        <div class="choice-area">
+          <button id="yesButton" class="primary-button yes-button" type="button">YES, absolutely <span>♡</span></button>
+          <button id="noButton" class="secondary-button" type="button">I need a moment</button>
+        </div>
+        <p id="choiceMessage" class="choice-message" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Celebration screen -->
+    <section id="celebrationScreen" class="screen celebration-screen is-hidden">
+      <div class="photo-panel celebration-art" role="img" aria-label="Illustrated glowing evening sky"></div>
+      <div class="glass-card celebration-card">
+        <div class="celebrate-icon" aria-hidden="true">✧</div>
+        <p class="eyebrow">A BEAUTIFUL NEW CHAPTER</p>
+        <h2>Here's to our story!</h2>
+        <p class="celebration-copy">May the days ahead be filled with patience, joy, friendship, and countless reasons to smile.</p>
+        <div class="memory-photo" aria-hidden="true"><span>♡</span></div>
+        <p class="closing-line">With all my heart,</p>
+        <p class="signature" id="signatureName">Your person</p>
+        <button id="replayButton" class="secondary-button replay-button" type="button">Replay the surprise ↺</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
